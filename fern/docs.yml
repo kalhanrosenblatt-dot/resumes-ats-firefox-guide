@@ -1,0 +1,8 @@
+instances:
+  - url: https://resumes-ats-help.docs.buildwithfern.com
+title: Resumes ATS | Firefox Resume Checker Guide
+navigation:
+  - page: Firefox Resume Checker
+    path: pages/welcome.mdx
+colors:
+  accentPrimary: '#2655C4'
